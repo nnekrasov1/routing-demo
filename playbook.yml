@@ -1,0 +1,8 @@
+- name: Check local practice host
+  hosts: localhost
+  connection: local
+  gather_facts: false
+  tasks:
+    - name: Print practice message
+      ansible.builtin.debug:
+        msg: "Ansible practice check"
